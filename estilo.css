@@ -4,7 +4,7 @@ font-family: "Creepster", system-ui;
    background-repeat: no-repeat;
    background-attachment: fixed;
    background-size: cover;
-
+   margin: 0;
 }
 
 h1{
@@ -25,4 +25,40 @@ width: 250px;
 height: 300px;
 }
 
+.site-header {
+   width: 100%;
+   box-sizing: border-box;
+   padding: 20px 32px;
+   background: #fff;
+   display: flex;
+   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+   flex-wrap: wrap;
+   align-items: center;
+   justify-content: space-between;
+   gap: 16px;
+}
 
+.logo img {
+   width: 96;
+   height: auto;
+}
+
+.informacoes .aluno{
+   font-size: 14px;
+   color: grey;
+   margin-bottom: 4px;
+}
+.informacoes .titulo-site{
+   font-size: 18px;
+   margin: 0;
+   color: black;
+}
+.site-nav a{
+   color: purple;
+   text-decoration: none;
+   font-weight: 600;
+}
+
+.site-nav a:hover{
+   text-decoration: underline;
+}
